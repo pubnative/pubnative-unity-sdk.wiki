@@ -34,6 +34,7 @@ do
 
 done
 ```
+3. Do not forget to check your project’s *“Frameworks Search Paths”* in your Build Settings. Make sure that the path for **Pubnative.framework** is provided correctly.
 
 **Important Note:** PubNative iOS SDK supports iOS 8.0 and up. Full-featured SDK supports iOS 9.0 and up.
 
