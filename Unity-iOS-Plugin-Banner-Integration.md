@@ -50,7 +50,7 @@ banner.TrackListener = TRACK_LISTENER_INSTANCE;
 
 ## Loading the Banner
 
-To load the Banner you should use the method: **`Load()`** must be invoked in the following way:
+To load the Banner you should use the **`Load()`** method. This method must be invoked in the following way:
 
 ```csharp
 banner.Load(); 
@@ -60,7 +60,7 @@ The result of this method will be received in the **LoadListener** callbacks.
 
 ## Showing the Banner
 
-The Banner can be displayed in two positions on the screen: TOP or BOTTOM. After the ad is loaded successfully, the method **`Show(Position position)`** must be used to display the ad.
+The Banner can be displayed in two positions on the screen: TOP or BOTTOM. After the ad is loaded successfully, the **`Show(Position position)`** method must be used to display the ad.
 
 Here’s are samples of how to show the Banner on top or bottom of the screen.
 
@@ -69,7 +69,7 @@ banner.Show (PNBanner.Position.TOP);
 banner.Show (PNBanner.Position.BOTTOM);
 ```
 
-Keep in mind this method should be called always after receiving confirmation that the ad was loaded successfully. Otherwise, it’ll result in an error and nothing will be displayed.
+_**Keep in mind this method should be called always after receiving confirmation that the ad was loaded successfully. Otherwise, it’ll result in an error and nothing will be displayed.**_
 
 **[Here](https://github.com/pubnative/pubnative-unity-sdk/wiki/Unity-iOS-Plugin-Banner-Integration-Code-Sample)** is a complete code sample about how you can integrate the Banner.
 
