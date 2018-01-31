@@ -14,7 +14,7 @@ PNBanner banner = PNBannerFactory.createBanner(this);
 
 In the previous sample **`this`** is an object which inherits from MonoBehaviour so it’s linked to a **GameObject**.
 
-After creating the banner you must set the **appToken** and **placement** properties:
+After creating the Banner you must set the **appToken** and **placement** properties:
 
 ```csharp
 banner.appToken = “App Token obtained from PubNative dashboard”;
@@ -60,9 +60,9 @@ The result of this method will be received in the **LoadListener** callbacks.
 
 ## Showing the Banner
 
-The banner can be displayed in two positions on the screen: TOP or BOTTOM. After the ad is loaded successfully, the method **`Show(Position position)`** must be used to display the ad.
+The Banner can be displayed in two positions on the screen: TOP or BOTTOM. After the ad is loaded successfully, the method **`Show(Position position)`** must be used to display the ad.
 
-Here’s are samples of how to show the banner on top or bottom of the screen.
+Here’s are samples of how to show the Banner on top or bottom of the screen.
 
 ```csharp
 banner.Show (PNBanner.Position.TOP); 
