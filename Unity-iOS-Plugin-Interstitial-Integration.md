@@ -1,6 +1,6 @@
 ## Creating the Interstitial
 
-The **PNInterstitial** should be created inside a script which is linked to a **GameObject**. It must be created using the PNInterstitialFactory **`createInterstitial()`** method which created a banner based on the platform that the application is being built for.
+The **PNInterstitial** should be created inside a script which is linked to a **GameObject**. It must be created using the PNInterstitialFactory **`createInterstitial()`** method which created an interstitial based on the platform that the application is being built for.
 
 ```csharp
 public static PNInterstitial createInterstitial(MonoBehaviour parent) 
@@ -46,7 +46,7 @@ Adding a **LoadListener** to the **PNInterstitial** is mandatory since it will s
 
 **TrackListener** is optional in case you want to receive callbacks when the ad has been impressed on screen or when the ad has been clicked.
 
-**ViewListener** is optional in case you want to receive callbacks when the interstitial has been shown and hidden.
+**ViewListener** is optional in case you want to receive callbacks when the Interstitial has been shown and hidden.
 
 Here’s an implementation sample:
 
@@ -58,7 +58,7 @@ interstitial.ViewListener = VIEW_LISTENER_INSTANCE;
 
 ## Loading the interstitial
 
-To load the Interstitial you should use the method: **`Load()`** must be invoked in the following way:
+To load the Interstitial you should use the **`Load()`** method. This method must be invoked in the following way:
 
 ```csharp
 interstitial.Load();  
@@ -75,7 +75,7 @@ Here’s is the sample of how to show interstitial on screen.
 interstitial.Show(); 
 ```
 
-Keep in mind this method should be called always after receiving confirmation that the ad was loaded successfully. Otherwise, it’ll result in an error and nothing will be displayed.
+_**Keep in mind this method should be called always after receiving confirmation that the ad was loaded successfully. Otherwise, it’ll result in an error and nothing will be displayed.**_
 
 **[Here](https://github.com/pubnative/pubnative-unity-sdk/wiki/Unity-iOS-Plugin-Interstital-Integration-Code-Sample)** is a complete code sample about how you can integrate the Interstitial.
 
