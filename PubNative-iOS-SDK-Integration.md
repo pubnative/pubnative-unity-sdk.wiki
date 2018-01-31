@@ -1,4 +1,4 @@
-[Download](https://github.com/pubnative/pubnative-ios-sdk/releases) the PubNative iOS SDK and **make sure that you include this step below when you export your Unity Project into a Xcode project.**
+When you export your Unity Project into a Xcode project make sure to include this step below;
 
 1. Select your target and navigate to the **Build Phases**. Then, add a **Run Script** step to your build steps.
 
@@ -39,4 +39,4 @@ done
 **Important Note:** PubNative iOS SDK supports iOS 8.0 and up. Full-featured SDK supports iOS 9.0 and up.
 
 ***
-**[<- Requirements for iOS Plugin](https://github.com/pubnative/pubnative-unity-sdk/wiki/Requirements-for-iOS-Plugin)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> PubNative Unity Plugin Integration](https://github.com/pubnative/pubnative-unity-sdk/wiki/PubNative-Unity-Plugin-Integration)**
+**[<- PubNative Unity Plugin Integration](https://github.com/pubnative/pubnative-unity-sdk/wiki/PubNative-Unity-Plugin-Integration)**
