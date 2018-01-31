@@ -65,8 +65,8 @@ The Banner can be displayed in two positions on the screen: TOP or BOTTOM. After
 Here’s are samples of how to show the Banner on top or bottom of the screen.
 
 ```csharp
-banner.Show (PNBanner.Position.TOP); 
-banner.Show (PNBanner.Position.BOTTOM);
+banner.Show(PNBanner.Position.TOP); 
+banner.Show(PNBanner.Position.BOTTOM);
 ```
 
 _**Keep in mind this method should be called always after receiving confirmation that the ad was loaded successfully. Otherwise, it’ll result in an error and nothing will be displayed.**_
