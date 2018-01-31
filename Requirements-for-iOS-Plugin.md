@@ -1,4 +1,4 @@
-* Unity Project. - _(This Plugin supports Unity 5)_
+* Unity Project. - _(This Plugin supports Unity 5 and up)_
 * PubNative iOS SDK
 * PubNative Unity Plugin.
 * An **App Token** provided in PubNative Dashboard.
