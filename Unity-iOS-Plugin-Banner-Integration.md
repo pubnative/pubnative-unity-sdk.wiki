@@ -9,7 +9,7 @@ public static PNBanner createBanner(MonoBehaviour parent);
 A sample of this instantiation is the following:
 
 ```csharp
-PNBanner banner = PNBannerFactory.createBanner (this);
+PNBanner banner = PNBannerFactory.createBanner(this);
 ```
 
 In the previous sample **`this`** is an object which inherits from MonoBehaviour so it’s linked to a **GameObject**.
@@ -26,14 +26,14 @@ Setting the listeners is also recommended to check the correct behavior of the a
 ```csharp
 public interface ILoadListener
 {
-    void OnLoadFinished ();
-    void OnLoadFailed (Exception error);
+    void OnLoadFinished();
+    void OnLoadFailed(Exception error);
 } 
 
 public interface ITrackListener
 {
-    void OnImpressionTracked ();
-    void OnClickTracked ();
+    void OnImpressionTracked();
+    void OnClickTracked();
 } 
 ```
 
