@@ -5,4 +5,4 @@
 * A **Placement Name** configured and obtained from the PubNative Dashboard
 
 ***
-**[<- iOS Integration](https://github.com/pubnative/pubnative-unity-sdk/wiki/iOS-Integration)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> Install PubNative iOS SDK](https://github.com/pubnative/pubnative-unity-sdk/wiki/Install-PubNative-iOS-SDK)**
+**[<- iOS Integration](https://github.com/pubnative/pubnative-unity-sdk/wiki/iOS-Integration)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> PubNative Unity Plugin Integration](https://github.com/pubnative/pubnative-unity-sdk/wiki/PubNative-Unity-Plugin-Integration)**
