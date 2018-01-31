@@ -1,7 +1,7 @@
 You can download the Unity Plugin from [here](https://drive.google.com/file/d/1XDDMR6tMDlGhGmn4KWL2qrPfdt0OBOtg/view?usp=sharing).
 
 * Open the project in the Unity Editor
-* Make sure that the **Assets** folder is created inside the project folder
+* Make sure that the **Assets** folder is created in the project folder
 * With the project open, Copy and Paste the **Editor**, **Plugins** and **Scripts** folders with all the files inside of them into the **Assets** folder. **(_You can dismiss the “Could not create texture from…” errors that come up in the console._)**
 
 Now the plugin is integrated and ready to begin the specific integration per ad format. You can integrate this plugin into 2 ad formats:
