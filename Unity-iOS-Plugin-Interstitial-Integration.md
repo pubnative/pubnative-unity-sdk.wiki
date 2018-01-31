@@ -65,7 +65,7 @@ interstitial.Load();
 ```
 The result of this method will be received in the **LoadListener** callbacks.
 
-# Showing the Interstitial
+## Showing the Interstitial
 
 After the ad is loaded successfully, the method **`Show()`** must be used to display the ad.
 
