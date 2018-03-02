@@ -39,4 +39,4 @@ done
 **Important Note:** PubNative iOS SDK supports iOS 8.0 and up. Full-featured SDK supports iOS 9.0 and up.
 
 ***
-**[<- PubNative Unity Plugin Integration](https://github.com/pubnative/pubnative-unity-sdk/wiki/PubNative-Unity-Plugin-Integration)**
+**[<- Integrating iOS Plugin](https://github.com/pubnative/pubnative-unity-sdk/wiki/Integrating-iOS-Plugin)**
