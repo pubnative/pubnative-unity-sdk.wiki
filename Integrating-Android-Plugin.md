@@ -9,4 +9,4 @@
 If you already have the project set up to be deployed in Android, importing the plugin might try to override your Manifest of gradle file. If that’s the case just keep your original file and add the dependencies from the plugin gradle file and the permissions from the Manifest.
 
 ***
-**[<- Requirements for Android Plugin](https://github.com/pubnative/pubnative-corona-sdk/wiki/Requirements-for-Android-Plugin)**
+**[<- Requirements for Android Plugin](https://github.com/pubnative/pubnative-unity-sdk/wiki/Requirements-for-Android-Plugin)**
