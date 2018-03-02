@@ -6,8 +6,8 @@ You can download the Unity Plugin from [here](https://drive.google.com/file/d/1X
 
 Now the plugin is integrated and ready to begin the specific integration per ad format. You can integrate this plugin into 2 ad formats:
 
-* [Banners](https://github.com/pubnative/pubnative-unity-sdk/wiki/Unity-iOS-Plugin-Banner-Integration)
-* [Interstitials](https://github.com/pubnative/pubnative-unity-sdk/wiki/Unity-iOS-Plugin-Interstitial-Integration)
+* [Banners](https://github.com/pubnative/pubnative-unity-sdk/wiki/Unity-Plugin-Banner-Integration)
+* [Interstitials](https://github.com/pubnative/pubnative-unity-sdk/wiki/Unity-Plugin-Interstitial-Integration)
 
 **Important Note:** Please make sure that you've checked and implemented **[this step](https://github.com/pubnative/pubnative-unity-sdk/wiki/PubNative-iOS-SDK-Integration)** correctly about PubNative iOS SDK Integration.
 
