@@ -68,4 +68,4 @@ public class InterstitialNative : MonoBehaviour, ILoadListener, ITrackListener, 
 ```
 
 ***
-**[<- Unity iOS Plugin Interstital Integration](https://github.com/pubnative/pubnative-unity-sdk/wiki/Unity-iOS-Plugin-Interstitial-Integration)**
+**[<- Unity Plugin Interstital Integration](https://github.com/pubnative/pubnative-unity-sdk/wiki/Unity-Plugin-Interstitial-Integration)**
