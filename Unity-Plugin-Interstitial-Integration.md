@@ -77,7 +77,7 @@ interstitial.Show();
 
 _**Keep in mind, this method should be called always after receiving confirmation that the ad was loaded successfully. Otherwise, it’ll result in an error and nothing will be displayed.**_
 
-**[Here](https://github.com/pubnative/pubnative-unity-sdk/wiki/Unity-iOS-Plugin-Interstital-Integration-Code-Sample)** is a complete code sample about how you can integrate the Interstitial.
+**[Here](https://github.com/pubnative/pubnative-unity-sdk/wiki/Unity-Plugin-Interstital-Integration-Code-Sample)** is a complete code sample about how you can integrate the Interstitial.
 
 ***
 **[<- PubNative Unity Plugin Integration](https://github.com/pubnative/pubnative-unity-sdk/wiki/PubNative-Unity-Plugin-Integration)**
