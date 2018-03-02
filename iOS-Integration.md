@@ -1,7 +1,7 @@
 PubNative iOS Plugin for Unity supports 2 ad formats:
 
-* [Banners](https://github.com/pubnative/pubnative-unity-sdk/wiki/Unity-iOS-Plugin-Banner-Integration)  
-* [Interstitials](https://github.com/pubnative/pubnative-unity-sdk/wiki/Unity-iOS-Plugin-Interstitial-Integration)
+* [Banners](https://github.com/pubnative/pubnative-unity-sdk/wiki/Unity-Plugin-Banner-Integration)  
+* [Interstitials](https://github.com/pubnative/pubnative-unity-sdk/wiki/Unity-Plugin-Interstitial-Integration)
 
 Please follow this integration guide to configure PubNative ads.
 
