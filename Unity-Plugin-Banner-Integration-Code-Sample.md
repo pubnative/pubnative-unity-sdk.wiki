@@ -66,5 +66,5 @@ public class BannerNative : MonoBehaviour, ILoadListener, ITrackListener
 ```
 
 ***
-**[<- Unity iOS Plugin Banner Integration](https://github.com/pubnative/pubnative-unity-sdk/wiki/Unity-iOS-Plugin-Banner-Integration)**
+**[<- Unity Plugin Banner Integration](https://github.com/pubnative/pubnative-unity-sdk/wiki/Unity-Plugin-Banner-Integration)**
 
