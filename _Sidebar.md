@@ -14,5 +14,5 @@
 
 **Displaying ads in Unity**
 
-* [Banner](https://github.com/pubnative/pubnative-unity-sdk/wiki/Corona-Plugin-Banner-Integration)
-* [Interstitial](https://github.com/pubnative/pubnative-unity-sdk/wiki/Corona-Plugin-Banner-Integration)
+* [Banner](https://github.com/pubnative/pubnative-unity-sdk/wiki/Unity-Plugin-Banner-Integration)
+* [Interstitial](https://github.com/pubnative/pubnative-unity-sdk/wiki/Unity-Plugin-Interstitial-Integration)
