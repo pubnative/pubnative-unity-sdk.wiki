@@ -20,7 +20,7 @@ interstitial.appToken = “App Token obtained from PubNative dashboard”;
 interstitial.placement = “Placement Name configured and obtained from the PubNative Dashboard”; 
 ```
 
-Setting the listeners is also recommended to check the correct behavior of the ads. There are three listeners for **PNInterstitial**: **`ILoadListener()`**, **`ITrackListener()`** and **`IViewListener()**.
+Setting the listeners is also recommended to check the correct behavior of the ads. There are three listeners for **PNInterstitial**: **`ILoadListener()`**, **`ITrackListener()`** and **`IViewListener()`**.
 
 ```csharp
 public interface ILoadListener
