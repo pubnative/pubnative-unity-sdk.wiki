@@ -74,4 +74,4 @@ _**Keep in mind, this method should be called always after receiving confirmatio
 **[Here](https://github.com/pubnative/pubnative-unity-sdk/wiki/Unity-Plugin-Banner-Integration-Code-Sample)** is a complete code sample about how you can integrate the Banner.
 
 ***
-**[<- PubNative Unity Plugin Integration](https://github.com/pubnative/pubnative-unity-sdk/wiki/PubNative-Unity-Plugin-Integration)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> Unity Plugin Interstitial Integration](https://github.com/pubnative/pubnative-unity-sdk/wiki/Unity-Plugin-Interstitial-Integration)**
+**[-> Unity Plugin Interstitial Integration](https://github.com/pubnative/pubnative-unity-sdk/wiki/Unity-Plugin-Interstitial-Integration)**
