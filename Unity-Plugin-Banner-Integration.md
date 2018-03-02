@@ -69,7 +69,7 @@ banner.Show(PNBanner.Position.TOP);
 banner.Show(PNBanner.Position.BOTTOM);
 ```
 
-_**Keep in mind this method should be called always after receiving confirmation that the ad was loaded successfully. Otherwise, it’ll result in an error and nothing will be displayed.**_
+_**Keep in mind, this method should be called always after receiving confirmation that the ad was loaded successfully. Otherwise, it’ll result in an error and nothing will be displayed.**_
 
 **[Here](https://github.com/pubnative/pubnative-unity-sdk/wiki/Unity-iOS-Plugin-Banner-Integration-Code-Sample)** is a complete code sample about how you can integrate the Banner.
 
