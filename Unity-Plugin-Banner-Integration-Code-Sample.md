@@ -22,7 +22,6 @@ public class BannerNative : MonoBehaviour, ILoadListener, ITrackListener
     void Start()
     {
         banner = PNBannerFactory.createBanner(this);
-
         banner.appToken = appToken;
         banner.placement = placement;
         banner.LoadListener = this;
