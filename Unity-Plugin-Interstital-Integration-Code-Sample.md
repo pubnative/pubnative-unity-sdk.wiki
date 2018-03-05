@@ -19,7 +19,6 @@ public class InterstitialNative : MonoBehaviour, ILoadListener, ITrackListener, 
     void Start()
     {
         interstitial = PNInterstitialFactory.createInterstitial(this);
-
         interstitial.appToken = appToken;
         interstitial.placement = placement;
         interstitial.LoadListener = this;
