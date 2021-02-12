@@ -8,6 +8,7 @@ Now the plugin is integrated and ready to begin the specific integration per ad 
 
 * [Banners](https://github.com/pubnative/pubnative-unity-sdk/wiki/Unity-Plugin-Banner-Integration)
 * [Interstitials](https://github.com/pubnative/pubnative-unity-sdk/wiki/Unity-Plugin-Interstitial-Integration)
+* [Rewarded Ads](https://github.com/pubnative/pubnative-unity-sdk/wiki/Unity-Plugin-Rewarded-Integration)
 
 **Important Note:** Please make sure that you've checked and implemented **[this step](https://github.com/pubnative/pubnative-unity-sdk/wiki/PubNative-iOS-SDK-Integration)** correctly about PubNative iOS SDK Integration.
 
