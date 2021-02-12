@@ -1,70 +1,66 @@
-```csharp
 using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 
-public class InterstitialNative : MonoBehaviour, ILoadListener, ITrackListener, IViewListener
+public class InterstitialNative : MonoBehaviour, IInterstitialListener
 {
-    private PNInterstitial interstitial;
+	private HyBidInterstitialAd interstitial;
 
-    public string appToken;
-    public string placement;
+	private bool isInterstitialLoading;
 
-    [SerializeField]
-    private Button _buttonLoadInterstitial;
+	public string appToken;
+	public string placement;
 
-    // Use this for initialization
-    void Start()
-    {
-        interstitial = PNInterstitialFactory.createInterstitial(this);
-        interstitial.appToken = appToken;
-        interstitial.placement = placement;
-        interstitial.LoadListener = this;
-        interstitial.TrackListener = this;
-        interstitial.ViewListener = this;
-        _buttonLoadInterstitial.onClick.AddListener(RequestInterstitial);
-    }
+	[SerializeField]
+	private Button _buttonLoadInterstitial;
 
-    private void RequestInterstitial()
-    {
-        if (interstitial != null) {
-            interstitial.Load();
-        }
-    }
+	// Use this for initialization
+	void Start ()
+	{
+		interstitial = HyBidInterstitialAdFactory.createInterstitialAd (this);
 
-    public void OnLoadFinished()
-    {
-        interstitial.Show();
-    }
+		interstitial.appToken = appToken;
+		interstitial.placement = placement;
+		interstitial.InterstitialListener = this;
+		_buttonLoadInterstitial.onClick.AddListener (RequestInterstitial);
+	}
 
-    public void OnLoadFailed(Exception error)
-    {
-        // Handle error
-    }
+	private void RequestInterstitial ()
+	{
+		if (interstitial != null && !isInterstitialLoading) {
+			isInterstitialLoading = true;
+			interstitial.Load();
+		}
+	}
 
-    public void OnImpressionTracked()
-    {
-        // Handle Impression
-    }
+	// Interstitial Listeners
+	public void OnInterstitialLoaded ()
+	{
+		isInterstitialLoading = false;
+		interstitial.Show ();
+	}
 
-    public void OnClickTracked()
-    {
-        // Handle Click
-    }
+	public void OnInterstitialLoadFailed (Exception error)
+	{
+		isInterstitialLoading = false;
+		// Handle error
+	}
 
-    public void OnShown()
-    {
-        // Handle interstitial show
-    }
+	public void OnInterstitialImpression ()
+	{
+		// Handle Impression
+	}
 
-    public void OnHidden()
-    {
-        // Handle interstitial hide
-    }
+	public void OnInterstitialClick ()
+	{
+		// Handle click
+	}
+
+	public void OnInterstitialDismissed ()
+	{
+		// Handle dismissed
+	}
+	
 }
-```
-
-***
-**[<- Unity Plugin Interstital Integration](https://github.com/pubnative/pubnative-unity-sdk/wiki/Unity-Plugin-Interstitial-Integration)**
