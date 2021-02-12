@@ -16,3 +16,4 @@
 
 * [Banner](https://github.com/pubnative/pubnative-unity-sdk/wiki/Unity-Plugin-Banner-Integration)
 * [Interstitial](https://github.com/pubnative/pubnative-unity-sdk/wiki/Unity-Plugin-Interstitial-Integration)
+* [Rewarded Ad](https://github.com/pubnative/pubnative-unity-sdk/wiki/Unity-Plugin-Rewarded-Integration)
