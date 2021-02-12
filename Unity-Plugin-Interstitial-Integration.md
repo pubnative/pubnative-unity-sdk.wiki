@@ -1,6 +1,6 @@
 ## Creating the Interstitial
 
-The **HyBidInterstitialAd** should be created inside a script which is linked to a **GameObject**. It must be created using the HyBidInterstitialAdFactory **`createInterstitialAd()`** method which created an interstitial based on the platform that the application is being built for.
+The **HyBidInterstitialAd** should be created inside a script which is linked to a **GameObject**. It must be created using the HyBidInterstitialAdFactory **`createInterstitialAd()`** method which creates an interstitial based on the platform that the application is being built for.
 
 ```csharp
 public static HyBidInterstitialAd createInterstitial(MonoBehaviour parent) 
