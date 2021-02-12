@@ -1,15 +1,15 @@
 ## Creating the Banner
 
-The **PNBanner** should be created inside a script which is linked to a **GameObject**. It must be created using the PNBannerFactory **`createBanner()`** method which created a banner based on the platform that the application is being built for.
+The **HyBidAdView** should be created inside a script which is linked to a **GameObject**. It must be created using the HyBidAdViewFactory **`createHyBidAdView()`** method which created a banner based on the platform that the application is being built for.
 
 ```csharp
-public static PNBanner createBanner(MonoBehaviour parent);
+public static HyBidAdView createHyBidAdView(MonoBehaviour parent);
 ```
 
 A sample of this instantiation is the following:
 
 ```csharp
-PNBanner banner = PNBannerFactory.createBanner(this);
+HyBidAdView banner = HyBidAdViewFactory.createHyBidAdView(this);
 ```
 
 In the previous sample **`this`** is an object which inherits from MonoBehaviour so it’s linked to a **GameObject**.
@@ -21,55 +21,39 @@ banner.appToken = “App Token obtained from PubNative dashboard”;
 banner.placement = “Placement Name configured and obtained from the PubNative Dashboard”;
 ```
 
-Setting the listeners is also recommended to check the correct behavior of the ads. There are two listeners for **PNBanner**: **`ILoadListener()`** and **`ITrackListener()`**.
+You should implement the **`IAdViewListener()`** for **HyBidAdView**.
 
 ```csharp
-public interface ILoadListener
+public interface IAdViewListener
 {
-    void OnLoadFinished();
-    void OnLoadFailed(Exception error);
-} 
+    void OnAdLoaded ();
 
-public interface ITrackListener
-{
-    void OnImpressionTracked();
-    void OnClickTracked();
+    void OnAdLoadFailed (Exception error);
+
+    void OnAdImpression ();
+
+    void OnAdClick ();
 } 
 ```
 
-Adding a **LoadListener** to the **PNBanner** is mandatory since it will send callbacks when the ad was loaded or failed. After the ad is loaded then it can be displayed.
-
-**TrackListener** is optional in case you want to receive callbacks when the ad has been impressed on screen or when the ad has been clicked.
+Adding an ** AdViewListener** to the ** HyBidAdView** is mandatory since it will send callbacks when the ad was loaded or failed. After the ad is loaded then it can be displayed.
 
 Here’s an implementation sample:
 
 ```csharp
-banner.LoadListener = LOAD_LISTENER_INSTANCE;
-banner.TrackListener = TRACK_LISTENER_INSTANCE; 
+banner.AdViewListener = AD_VIEW_LISTENER_INSTANCE;
 ```
 
 ## Loading the Banner
 
-To load the Banner you should use the **`Load()`** method. This method must be invoked in the following way:
+To load the Banner you should use the **`Load(position)`** method. It can be displayed in two positions on the screen: TOP(1) or BOTTOM(2). This method must be invoked in the following way:
 
 ```csharp
-banner.Load(); 
+banner.Load(1); //Show banner on Top of the screen
+banner.Load(2); //Show banner on the Bottom of the screen
 ```
 
-The result of this method will be received in the **LoadListener** callbacks.
-
-## Showing the Banner
-
-The Banner can be displayed in two positions on the screen: TOP or BOTTOM. After the ad is loaded successfully, the **`Show(Position position)`** method must be used to display the ad.
-
-Here’s are samples of how to show the Banner on top or bottom of the screen.
-
-```csharp
-banner.Show(PNBanner.Position.TOP); 
-banner.Show(PNBanner.Position.BOTTOM);
-```
-
-_**Keep in mind, this method should be called always after receiving confirmation that the ad was loaded successfully. Otherwise, it’ll result in an error and nothing will be displayed.**_
+The result of this method will be received in the ** IAdViewListener** callbacks.
 
 **[Here](https://github.com/pubnative/pubnative-unity-sdk/wiki/Unity-Plugin-Banner-Integration-Code-Sample)** is a complete code sample about how you can integrate the HyBidAdView.
 
