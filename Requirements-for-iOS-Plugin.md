@@ -1,6 +1,6 @@
 * Unity Project. - _(This Plugin supports Unity 5 and up)_
-* PubNative iOS SDK
-* PubNative Unity Plugin.
+* HyBid iOS SDK
+* HyBid Unity Plugin.
 * An **App Token** provided in PubNative Dashboard.
 * A **Placement Name** configured and obtained from the PubNative Dashboard
 
