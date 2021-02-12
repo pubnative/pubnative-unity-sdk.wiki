@@ -5,65 +5,67 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 
-public class BannerNative : MonoBehaviour, ILoadListener, ITrackListener
+public class BannerNative : MonoBehaviour, IAdViewListener
 {
-    private PNBanner banner;
+	private HyBidAdView banner;
 
-    public string appToken;
-    public string placement;
+	public string appToken;
+	public string placement;
 
-    [SerializeField]
-    private Button _buttonLoadBanner;
+	[SerializeField]
+	private Button _buttonLoadTopBanner;
 
-    [SerializeField]
-    private Button _buttonHideBanner;
+	[SerializeField]
+	private Button _buttonLoadBottomBanner;
 
-    // Use this for initialization
-    void Start()
-    {
-        banner = PNBannerFactory.createBanner(this);
-        banner.appToken = appToken;
-        banner.placement = placement;
-        banner.LoadListener = this;
-        banner.TrackListener = this;
-        _buttonLoadBanner.onClick.AddListener(RequestBanner);
-        _buttonHideBanner.onClick.AddListener(HideBanner);
-    }
+	[SerializeField]
+	private Button _buttonHideBanner;
 
-    private void RequestBanner()
-    {
-        if (banner != null) {
-            banner.Load();
-        }
-    }
+	// Use this for initialization
+	void Start ()
+	{
+		banner = HyBidAdViewFactory.createHyBidAdView (this);
 
-    private void HideBanner()
-    {
-        banner.Hide();
-    }
+		banner.appToken = appToken;
+		banner.placement = placement;
+		banner.AdViewListener = this;
+		_buttonLoadTopBanner.onClick.AddListener (delegate { RequestBanner(1); });
+		_buttonLoadBottomBanner.onClick.AddListener (delegate { RequestBanner(2); });
+		_buttonHideBanner.onClick.AddListener (HideBanner);
+	}
 
-    public void OnLoadFinished()
-    {
-        banner.Show(PNBanner.Position.TOP);
-    }
+	private void RequestBanner (int atPosition)
+	{
+		if (banner != null) {
+			banner.Load (atPosition);
+		}
+	}
 
-    public void OnLoadFailed(Exception error)
-    {
-        // Handle error
-    }
+	private void HideBanner ()
+	{
+		if (banner != null) {
+			banner.Hide ();
+		}
+	}
 
-    public void OnImpressionTracked()
-    {
-        // Handle Impression
-    }
+	public void OnAdLoaded ()
+	{
+	}
 
-    public void OnClickTracked()
-    {
-        // Handle Click
-    }
-} 
+	public void OnAdLoadFailed (Exception error)
+	{
+		// Handle error
+	}
+
+    public void OnAdImpression ()
+	{
+		// Handle Impression
+	}
+
+    public void OnAdClick ()
+	{
+		// Handle Click
+	}
+
+}
 ```
-
-***
-**[<- Unity Plugin Banner Integration](https://github.com/pubnative/pubnative-unity-sdk/wiki/Unity-Plugin-Banner-Integration)**
-
