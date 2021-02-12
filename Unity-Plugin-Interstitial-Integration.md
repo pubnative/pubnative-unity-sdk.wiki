@@ -69,4 +69,4 @@ _**Keep in mind, this method should be called always after receiving confirmatio
 **[Here](https://github.com/pubnative/pubnative-unity-sdk/wiki/Unity-Plugin-Interstital-Integration-Code-Sample)** is a complete code sample about how you can integrate the Interstitial.
 
 ***
-**[<- Unity Plugin Banner Integration](https://github.com/pubnative/pubnative-unity-sdk/wiki/Unity-Plugin-Banner-Integration)**
+**[<- Unity Plugin Banner Integration](https://github.com/pubnative/pubnative-unity-sdk/wiki/Unity-Plugin-Banner-Integration)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> Unity Plugin Rewarded Integration](https://github.com/pubnative/pubnative-unity-sdk/wiki/Unity-Plugin-Rewarded-Integration)**
