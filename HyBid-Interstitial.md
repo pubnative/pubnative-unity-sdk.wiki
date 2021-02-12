@@ -1,14 +1,14 @@
 ## Creating the Interstitial
 
-The **PNInterstitial** should be created inside a script which is linked to a **GameObject**. It must be created using the PNInterstitialFactory **`createInterstitial()`** method which created an interstitial based on the platform that the application is being built for.
+The **HyBidInterstitialAd** should be created inside a script which is linked to a **GameObject**. It must be created using the HyBidInterstitialAdFactory **`createInterstitialAd()`** method which created an interstitial based on the platform that the application is being built for.
 
 ```csharp
-public static PNInterstitial createInterstitial(MonoBehaviour parent) 
+public static HyBidInterstitialAd createInterstitial(MonoBehaviour parent) 
 ```
 A sample of this instantiation is the following:
 
 ```csharp
-PNInterstitial interstitial = PNInterstitialFactory.createInterstitial(this);  
+HyBidInterstitialAd interstitial = HyBidInterstitialAdFactory.createInterstitialAd(this);  
 ```
 
 In the previous sample **`this`** is an object which inherits from MonoBehaviour so it’s linked to a **GameObject**.
@@ -20,40 +20,29 @@ interstitial.appToken = “App Token obtained from PubNative dashboard”;
 interstitial.placement = “Placement Name configured and obtained from the PubNative Dashboard”; 
 ```
 
-Setting the listeners is also recommended to check the correct behavior of the ads. There are three listeners for **PNInterstitial**: **`ILoadListener()`**, **`ITrackListener()`** and **`IViewListener()`**.
+Setting the listener is also recommended to check the correct behaviour of the ads. You should implement the **`IInterstitialListener`** for **HyBidInterstitialAd**.
 
 ```csharp
-public interface ILoadListener
+public interface IInterstitialListener
 {
-    void OnLoadFinished();
-    void OnLoadFailed(Exception error);
-} 
+    void OnInterstitialLoaded ();
 
-public interface ITrackListener
-{
-    void OnImpressionTracked();
-    void OnClickTracked();
-} 
+    void OnInterstitialLoadFailed (Exception error);
 
-public interface IViewListener
-{
-    void OnShown();
-    void OnHidden();
-} 
+    void OnInterstitialImpression ();
+
+    void OnInterstitialClick ();
+
+    void OnInterstitialDismissed ();
+}
 ```
 
-Adding a **LoadListener** to the **PNInterstitial** is mandatory since it will send callbacks when the ad was loaded or failed. After the ad is loaded then it can be displayed.
-
-**TrackListener** is optional in case you want to receive callbacks when the ad has been impressed on screen or when the ad has been clicked.
-
-**ViewListener** is optional in case you want to receive callbacks when the Interstitial has been shown and hidden.
+Adding an **InterstitialListener** to the ** HyBidInterstitialAd** is mandatory since it will send callbacks when the ad was loaded or failed. After the ad is loaded then it can be displayed.
 
 Here’s an implementation sample:
 
 ```csharp
-interstitial.LoadListener = LOAD_LISTENER_INSTANCE;
-interstitial.TrackListener = TRACK_LISTENER_INSTANCE; 
-interstitial.ViewListener = VIEW_LISTENER_INSTANCE; 
+interstitial.InterstitialListener = INTERSTITIAL_LISTENER_INSTANCE;
 ```
 
 ## Loading the interstitial
@@ -63,7 +52,7 @@ To load the Interstitial you should use the **`Load()`** method. This method mus
 ```csharp
 interstitial.Load();  
 ```
-The result of this method will be received in the **LoadListener** callbacks.
+The result of this method will be received in the ** InterstitialListener** callbacks.
 
 ## Showing the Interstitial
 
